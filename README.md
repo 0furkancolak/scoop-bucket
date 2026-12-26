@@ -15,6 +15,7 @@ scoop bucket add 0furkancolak https://github.com/0furkancolak/scoop-bucket
 | [Citadel Gateway](https://citadel-gateway.nafru.com/en/) | An API gateway for HTTP services | `scoop install citadel-gateway` |
 | [Sieve Scan](https://sieve-scan.nafru.com/en/) | Finds secrets left in your code | `scoop install sieve-scan` |
 | [Beacon Uptime](https://beacon-uptime.nafru.com/en/) | A monitor that tells you when a site is down | `scoop install beacon-uptime` |
+| [Belfry Agents](https://belfry-agents.nafru.com/en/) | All your coding agents in one list | `scoop install belfry-agents` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `scoop install tracelanes` |
 
 `scoop update *` brings new versions. The programs are not signed for Windows. Scoop checks the SHA-256 of every download.
