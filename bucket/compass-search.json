@@ -1,13 +1,13 @@
 {
-    "version": "0.1.1",
+    "version": "0.2.0",
     "description": "Compass Search looks through files in parallel for a regular expression or literal text. It respects .gitignore and never changes a file.",
     "homepage": "https://compass-search.nafru.com/en/",
-    "license": "MIT",
+    "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/0furkancolak/compass-search/releases/download/v0.1.1/compass-search-0.1.1-x86_64-pc-windows-msvc.zip",
-            "hash": "9353076053b7ff984e29a1309ac02c0661b509c2ceb239c31954adfa5c1e302e",
-            "extract_dir": "compass-search-0.1.1-x86_64-pc-windows-msvc"
+            "url": "https://github.com/0furkancolak/compass-search/releases/download/v0.2.0/compass-search-0.2.0-x86_64-pc-windows-msvc.zip",
+            "hash": "86443e6672b457bd084410979f29eb792241e015b7ea13b3aac661247d285a5f",
+            "extract_dir": "compass-search-0.2.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": "compass-search.exe",
