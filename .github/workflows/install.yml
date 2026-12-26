@@ -1,0 +1,26 @@
+name: Install
+# Installs and starts every program of the bucket, the way a user does.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Invoke-RestMethod get.scoop.sh -OutFile install.ps1
+          ./install.ps1 -RunAsAdmin
+          $env:PATH = "$HOME\scoop\shims;$env:PATH"
+          scoop bucket add 0furkancolak https://github.com/0furkancolak/scoop-bucket
+          foreach ($manifest in Get-ChildItem bucket/*.json) {
+            scoop install "0furkancolak/$($manifest.BaseName)"
+            & $manifest.BaseName --version
+            if ($LASTEXITCODE -ne 0) { throw "$($manifest.BaseName) does not start" }
+          }
