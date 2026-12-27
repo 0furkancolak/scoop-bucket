@@ -24,6 +24,8 @@ scoop bucket add 0furkancolak https://github.com/0furkancolak/scoop-bucket
 | [Belfry Agents](https://belfry-agents.nafru.com/en/) | All your coding agents in one list | `scoop install belfry-agents` |
 | [Pulse Metrics](https://pulse-metrics.nafru.com/en/) | Metrics for your machine | `scoop install pulse-metrics` |
 | [Atlas Disk](https://atlas-disk.nafru.com/en/) | What takes up space on your disk? | `scoop install atlas-disk` |
+| [River Logs](https://river-logs.nafru.com/en/) | Many logs, one stream | `scoop install river-logs` |
+| [Caravan Services](https://caravan-services.nafru.com/en/) | Starts the services of your project together | `scoop install caravan-services` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `scoop install tracelanes` |
 
 `scoop update *` brings new versions. The programs are not signed for Windows. Scoop checks the SHA-256 of every download.
