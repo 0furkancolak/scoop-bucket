@@ -29,5 +29,6 @@ scoop bucket add 0furkancolak https://github.com/0furkancolak/scoop-bucket
 | [Errand API](https://errand-api.nafru.com/en/) | HTTP requests that live in files | `scoop install errand-api` |
 | [Ledger Git](https://ledger-git.nafru.com/en/) | A git client that never rewrites history | `scoop install ledger-git` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `scoop install tracelanes` |
+| [Swale](https://swale.nafru.com/en/) | Every database, in one calm window | `scoop install swale` |
 
 `scoop update *` brings new versions. The programs are not signed for Windows. Scoop checks the SHA-256 of every download.
