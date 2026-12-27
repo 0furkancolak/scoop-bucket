@@ -1,6 +1,6 @@
 {
     "version": "0.2.0",
-    "description": "River Logs follows several log files and commands at once and merges them into a single stream, in order of time.",
+    "description": "River Logs follows several log files and commands at once and merges them into a single stream.",
     "homepage": "https://river-logs.nafru.com/en/",
     "license": "Apache-2.0",
     "architecture": {
