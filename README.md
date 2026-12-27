@@ -28,6 +28,7 @@ scoop bucket add 0furkancolak https://github.com/0furkancolak/scoop-bucket
 | [Caravan Services](https://caravan-services.nafru.com/en/) | Starts the services of your project together | `scoop install caravan-services` |
 | [Errand API](https://errand-api.nafru.com/en/) | HTTP requests that live in files | `scoop install errand-api` |
 | [Ledger Git](https://ledger-git.nafru.com/en/) | A git client that never rewrites history | `scoop install ledger-git` |
+| [Cargo Speedup](https://cargo-speedup.nafru.com/en/) | A cargo extension for shorter Rust builds | `scoop install cargo-speedup` |
 | [Tracelanes](https://tracelanes.nafru.com/en/) | Which service slowed the request? | `scoop install tracelanes` |
 | [Swale](https://swale.nafru.com/en/) | Every database, in one calm window | `scoop install swale` |
 
